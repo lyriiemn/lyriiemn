@@ -1,112 +1,217 @@
 export const PROFILE = {
-  handle: 'lyriiemn',
-  title: 'Lucian Ciel Vaeriōn',
-  subtitle: 'vintage noble spirit · casa real vaelor',
-  frenchTag: 'ton cœur est à moi',
-  song: {
-    title: 'The Prince',
-    artist: 'Madeon',
+  handle: '@lyriiemn',
+  name: 'Lucian Ciel Vaeriōn',
+  shortName: 'Lucian',
+  subtitle: 'casa real vaelor · eridia',
+  motto: 'ton cœur est à moi',
+  status: 'café, libros & calma',
+  welcome:
+    'Antiguo regente por deber, estudiante de sistemas por elección y enamorado empedernido de las tardes serenas. Cambió el mármol de la corte por el aroma del café recién molido, novelas de ciencia ficción y una paz que no piensa devolver por ninguna corona.',
+
+  images: {
+    banner: './images/banner-portada.jpg',
+    avatar: './images/portada.jpg',
+    chronicleBanner: './images/eridia-banner.jpg',
+    zafir: './images/zafir.jpg',
+    pets: './images/kino-kanela.jpg',
   },
-  intro:
-    'Regente retirado por voluntad propia, estudiante de sistemas y charlatán empedernido. Cambié el protocolo de palacio por mañanas con olor a café, libros de ciencia ficción y una paz que no pienso devolver por ninguna corona.',
-  epigraph: {
-    text: 'He who has felt the deepest grief is best able to experience supreme happiness.',
-    author: 'Alexandre Dumas, The Count of Monte Cristo',
+
+  quotes: {
+    home: {
+      text: 'He who has felt the deepest grief is best able to experience supreme happiness.',
+      author: 'Alexandre Dumas · The Count of Monte Cristo',
+    },
+    chronicle: {
+      text: 'Nothing is sweeter than one’s own home, even if one dwells in a rich house in a strange land.',
+      author: 'Homer · The Odyssey',
+    },
+    partner: {
+      text: 'C’est le temps que tu as perdu pour ta rose qui fait ta rose si importante.',
+      author: 'Antoine de Saint-Exupéry · Le Petit Prince',
+    },
+    gallery: {
+      text: 'The greatest happiness of life is the conviction that we are loved; loved for ourselves, or rather, loved in spite of ourselves.',
+      author: 'Victor Hugo · Les Misérables',
+    },
   },
+
+  playlist: [
+    {
+      id: 'aurora',
+      title: 'Exist For Love',
+      artist: 'AURORA',
+      mood: 'suave · ternura antigua',
+      note: 'Para las tardes lentas donde el mundo deja de hacer ruido y todo vuelve a sentirse tibio.',
+    },
+    {
+      id: 'ariana',
+      title: 'supernatural',
+      artist: 'Ariana Grande',
+      mood: 'etérea · calma',
+      note: 'Esa sensación luminosa de haber encontrado al fin el lugar exacto al que pertenecía.',
+    },
+    {
+      id: 'illit',
+      title: 'Pop',
+      artist: 'ILLIT',
+      mood: 'dulce · chispas de mañana',
+      note: 'El lado más risueño y vivaz de Lucian cuando baja la guardia y sonríe sin reservas.',
+    },
+  ],
+
   stats: [
     { label: 'Nombre', value: 'Lucian Vaeriōn' },
     { label: 'Edad & Estatura', value: '24 años · 1,78 m' },
-    { label: 'Orientación', value: 'Bisexual · Versátil' },
+    { label: 'Estado civil', value: 'En pareja' },
+    { label: 'Orientación', value: 'Zafirsexual' },
     { label: 'Linaje', value: 'Casa Real Vaelor · Eridia' },
-    { label: 'Ocupación', value: 'Sistemas Informáticos & Cafetería' },
-    { label: 'Face Claims', value: 'Choi Soobin (TXT) · Byun Baekhyun (EXO)' },
+    { label: 'Ocupación', value: 'Sistemas & Cafetería' },
+    {
+      label: 'Face Claims',
+      value: 'Choi Soobin · Byun Baekhyun · Sangwon (ALD1)',
+      wide: true,
+    },
   ],
-  summary: [
-    'Lucian jamás debió llevar una corona. Siendo el hermano del medio de un linaje real, creció convencido de que su destino estaría lejos del trono, entre libros y una vida relativamente tranquila. Sin embargo, cuando la tragedia golpeó a su familia mientras su hermano mayor se encontraba lejos en una misión de paz, no tuvo elección: debió dar un paso al frente, sostener el reino y cargar con el peso de una guerra que nunca pidió. Apenas la calma regresó y su hermano pudo ocupar el lugar que le correspondía, tomó una decisión que sacudió a la corte: renunciar a los lujos, al protocolo y al poder para reclamar una vida normal.',
-    'Las secuelas de aquel pasado no desaparecieron con el fin del conflicto. A causa del estrés postraumático desarrolló una memoria frágil que suele jugarle malas pasadas, haciendo que se le escapen desde detalles cotidianos hasta sucesos importantes; lejos de dar explicaciones, prefiere que lo vean simplemente como alguien despistado. A esto se suma una marcada hiperacusia que vuelve insoportables los ruidos fuertes o repentinos, motivo por el cual busca siempre ambientes tranquilos.',
-    'En la actualidad lleva una rutina sencilla y sin ostentaciones. Cursa la Licenciatura en Sistemas Informáticos como un estudiante más, disfruta de los videojuegos en la computadora de gama alta que armó con esfuerzo propio y trabaja medio tiempo en una cafetería acogedora solo porque adora el aroma del café recién hecho por las mañanas, aunque irónicamente no soporte su sabor amargo. Encuentra su mayor felicidad en las tardes apacibles leyendo ciencia ficción en su plaza favorita.',
-  ],
+
   appearance: [
-    'Con una estatura de 1,78 metros, Lucian posee una complexión menuda, delgada y estilizada que transmite serenidad a simple vista. Lejos de proyectar una presencia intimidante, cada uno de sus gestos resulta suave, tranquilo y gentil.',
-    'Su cabello castaño claro enmarca un rostro de facciones delicadas y armoniosas. Uno de sus rasgos más llamativos son sus ojos color avellana: una mirada cambiante que oscila entre el marrón claro, matices grisáceos y destellos verdes según cómo incida la luz del día sobre ellos.',
+    'Con una estatura de 1,78 metros, Lucian posee una complexión menuda, delgada y estilizada que transmite serenidad a simple vista. Lejos de proyectar una presencia intimidante, cada uno de sus ademanes resulta suave, elegante y gentil.',
+    'Su rasgo más distintivo es su cabello rubio, semilargo y con ondas suaves que enmarca un rostro de facciones delicadas y armoniosas. Sus ojos color avellana guardan una mirada cambiante que oscila entre el marrón claro, matices grisáceos y destellos verdes según la luz del día.',
   ],
+
   personality: [
-    'Lucian es la prueba viviente de que un pasado pesado no tiene por qué endurecer el corazón. De trato dulce, gentil y sumamente expresivo, transmite una calidez inmediata que contrasta con sus modales cuidados de otra época. Lejos de ser distante o frío, tiene una energía muy animada, risueña y afectuosa.',
-    'Su rasgo más inconfundible es lo mucho que disfruta conversar. Es un auténtico nerd apasionado por la ciencia ficción, la tecnología y los videojuegos, y apenas entra en un mínimo de confianza puede transformarse en un loro andante capaz de hablar durante horas con genuino entusiasmo. Aunque sus lagunas de memoria a veces lo hacen ver distraído y evita los ruidos estridentes por su hiperacusia, en cualquier ambiente sereno es el primero en llenar el espacio de charlas, risas y buena compañía.',
-    'Sin embargo, esa facilidad para conversar tiene un límite muy claro: su vida pasada en la realeza. Lucian se negará con amabilidad —pero con absoluta firmeza— a hablar sobre la corona, la guerra o su origen, desviando el tema cada vez que alguien intenta indagar. Solo con personas realmente allegadas, aquellas que se ganan su confianza más profunda con el tiempo, podría llegar a abrir esa puerta y contar fragmentos de su historia.',
+    'Lucian es la prueba viviente de que un pasado sombrío no tiene por qué endurecer el corazón. De trato dulce, cálido y sumamente expresivo, combina unos modales cuidados de otra época con una energía vivaz, risueña y profundamente afectuosa.',
+    'Quienes logran cruzar el umbral de su confianza descubren enseguida a un auténtico entusiasta de la ciencia ficción, la tecnología y los videojuegos, capaz de hablar durante horas como un loro andante con genuina emoción. Aunque el estrés postraumático le dejó lagunas de memoria que suele disimular bajo una apariencia despistada y una marcada hiperacusia que lo aleja de los ruidos estridentes, en cualquier espacio sereno es el primero en llenar el aire de conversación y ternura.',
   ],
+
+  secretNote:
+    'Existe un límite claro tras su calidez cotidiana: Lucian se negará siempre —con cortesía, pero con absoluta firmeza— a hablar sobre su vida pasada en la realeza. Solo a quienes se ganan un lugar verdaderamente íntimo en su corazón podría llegar a confiarles fragmentos de su historia.',
+
   traits: [
     'Trato dulce y expresivo',
     'Modales de corte sin rigidez',
     'Conversador incansable en confianza',
-    'Reservado con su pasado real',
+    'Hermético con su origen real',
     'Amante de la ciencia ficción',
     'Hiperacusia ante ruidos bruscos',
     'Lagunas de memoria (TEPT)',
   ],
+
+  summary: [
+    'Lucian jamás estuvo destinado a llevar una corona. Nacido como el hermano del medio de un linaje real marcado por siglos de honor y deber, creció convencido de que su porvenir transcurriría lejos del trono, entre libros y una existencia tranquila. Sin embargo, cuando la traición golpeó el corazón del reino mientras su hermana mayor se hallaba lejos en una misión diplomática de paz, el deber cayó sobre sus hombros sin pedir permiso. Debió sostener la regencia y cargar con una guerra que nunca deseó; apenas la calma regresó y la heredera legítima pudo ocupar su lugar, Lucian tomó una decisión que estremeció a la corte: renunciar al lujo, al protocolo y al poder para reclamar una vida común.',
+    'El fin del conflicto no borró sus secuelas. El estrés postraumático le dejó una memoria frágil capaz de extraviar tanto pequeños gestos cotidianos como hechos importantes, un desgaste que prefiere ocultar dejando que el mundo lo crea simplemente distraído. A ello se suma una hiperacusia persistente que vuelve hirientes los estruendos y lo empuja a buscar siempre refugio en la calma.',
+    'Hoy disfruta de una rutina sobria y luminosa lejos de las miradas de la corte, pese a la silenciosa sobreprotección que su familia aún ejerce a la distancia. Cursa la Licenciatura en Sistemas Informáticos como un estudiante más, alimenta su afición por los videojuegos en la computadora que armó con esfuerzo propio y trabaja medio tiempo en una cafetería acogedora por el simple placer de respirar el aroma del café recién hecho por las mañanas, aunque irónicamente jamás haya tolerado su sabor amargo.',
+  ],
+
   chapters: [
     {
       numeral: 'I',
       title: 'Donde se quebró el viento',
       paragraphs: [
-        'Aquella tarde, cuando los representantes de las Grandes Casas se reunieron con la última esperanza de alcanzar un acuerdo, todos llevábamos el corazón en vilo. La idea de una guerra resultaba demasiado abstracta para alguien de quince años, y menos aún para el hermano del medio, que nunca había sido preparado para gobernar. Mi hermano mayor, Daimón, ni siquiera estaba en la capital: había partido semanas antes en una misión diplomática de paz más allá de las fronteras para asegurar alianzas antes de que la tensión estallara.',
-        'Mi familia, la Casa Vaelor, insistió repetidas veces en el camino del diálogo. Pero la Casa Ravek había dejado de escuchar razones. Obsesionados con expandir sus territorios y adueñarse de los puertos comerciales más estratégicos, cruzaron todo límite ético hasta volverse impredecibles y violentos. Eridia era un reino vasto donde la mayoría llevaba vidas comunes, mientras el orden y la defensa recaían sobre varias Casas. A los Vaelor se nos distinguía por la mente analítica y la lealtad, y algunos nacíamos con una marca en la piel que, al llegar a la mayoría de edad, brillaba para conducirnos a la Selección: el instante en que conocías al dragón que sería tu otra mitad hasta el fin de tus días.',
-        'Durante siglos, los Vaerion sostuvimos el liderazgo del reino. Mi padre, Evrian, imponía respeto con una serenidad natural; su don era el dominio del cielo y podía convocar tormentas enteras dirigiendo cada rayo a voluntad. Al frente de la Casa Ravek estaba Haeros Ryvan, su mejor amigo, dueño de la inquietante habilidad de replicarse cuantas veces deseara. Aquella tarde, ambos estaban reunidos en el edificio central de Eridia.',
-        'Yo estaba sentado en los jardines, deshojando distraídamente una rosa junto a mi hermano menor, Sayer, cuando una ráfaga abrasadora nos arrancó del suelo. Tardé unos segundos eternos en enfocar entre el zumbido de mis oídos y el humo negro. Fuego. Me cubrí la nariz mientras tosía y corrí hacia Sayer raspándome las rodillas contra las piedras. Al alzarlo en brazos y mirar hacia atrás, sentí que el alma se me caía a los pies: el edificio central ya no existía.',
-        'Corrí sorteando escombros mientras él lloraba aferrado a mi cuello. Apenas logré ponerlo a cubierto sobre el césped, una segunda explosión quebró la tarde y me dejó los tímpanos ardiendo. Sobre el humo oscuro resonó el último rugido agónico del dragón de mi padre antes de que el viento se detuviera de golpe. Nadie podía haber sobrevivido a eso. Nadie.',
+        'Aquella tarde, cuando los representantes de las Grandes Casas se congregaron en la capital con la última esperanza de sellar una tregua, un presagio mudo pesaba sobre Eridia. Para un muchacho que jamás había sido educado para empuñar el cetro —siendo el hermano del medio de la Casa Vaelor—, la palabra guerra resultaba todavía lejana, casi irreal. Su padre, Evrian, eludía el asunto con delicadeza cada vez que Lucian intentaba indagar, pero la zozobra ya había desbordado los salones de mármol: se respiraba en los comercios que bajaban sus persianas antes del ocaso y en el murmullo apresurado de las calles. Mientras tanto, Korai, su hermana mayor y heredera legítima, se encontraba lejos de la capital, embarcada desde hacía semanas en una misión diplomática de paz más allá de las fronteras para asegurar alianzas antes de que la tensión estallara.',
+        'La Casa Vaelor había defendido hasta el último instante el camino de la palabra, pero la Casa Ravek había cerrado los oídos a toda razón. Impulsados por una ambición desmedida de territorios y puertos estratégicos, sus ataques fronterizos habían escalado hasta volverlos violentos e impredecibles. En el vasto reino de Eridia, donde el grueso de la población llevaba vidas corrientes, el equilibrio descansaba sobre unas pocas Casas antiguas. A los Vaelor los definía una mente analítica y una lealtad inquebrantable, además de una marca de nacimiento que, al llegar el momento, resplandecía para guiarlos hacia la Selección: el rito sagrado en que el dragón elegido sellaba un vínculo indivisible de vida y poder con su jinete.',
+        'Durante siglos, los Vaerion sostuvieron la corona con serenidad. Evrian no necesitaba alzar la voz para imponer respeto; dueño del cielo y las tormentas, su voluntad bastaba para reunir relámpagos y trazar su caída, recordando a cualquiera que los cielos eran el sendero de dragones y grifos por igual. Frente a él, al mando de la Casa Ravek, estaba Haeros Ryvan, quien había sido su amigo más cercano y poseía la inquietante facultad de replicarse a voluntad. Ambos se hallaban reunidos con el resto de los señores en el edificio central aquella tarde.',
+        'Afuera, bajo la luz tibia de los jardines, Lucian deshojaba distraídamente una rosa junto a su hermano menor, Sayer, cuando una ráfaga abrasadora los arrancó del suelo y los arrojó contra la piedra. Tardó unos segundos eternos en recuperar el aliento entre un zumbido agudo que le cegaba los oídos y una cortina asfixiante de humo negro. El fuego teñía la tarde de naranja. Tosiendo y cubriéndose el rostro con el antebrazo, el pánico lo obligó a incorporarse con las rodillas raspadas hasta encontrar la silueta menuda de Sayer entre la ceniza. Apenas logró alzarlo contra su pecho y mirar atrás, el mundo se vació bajo sus pies: el edificio central ya no existía.',
+        'Su cuerpo entero clamó por correr hacia las ruinas en busca de su padre, pero el llanto contenido de Sayer aferrado a su cuello lo devolvió a la urgencia de salvar lo único que aún tenía en brazos. Sorteó escombros hasta depositarlo sobre el césped, lejos del humo más denso, intentando hallar palabras que prometieran calma. No alcanzó a terminarlas. Una segunda explosión desgarró la tarde con una violencia que le dejó los tímpanos ardiendo y derrumbó los últimos muros en una lluvia de ceniza. Sobre el cielo ennegrecido resonó entonces el último rugido agónico del dragón de Evrian, y de súbito el viento cesó por completo. Nadie podía haber sobrevivido a aquello. En el silencio que siguió, mientras Sayer preguntaba por su padre entre lágrimas, Lucian comprendió que su infancia acababa de extinguirse.',
       ],
     },
     {
       numeral: 'II',
       title: 'El telar de la penumbra',
       paragraphs: [
-        'De aquella tarde pasaron nueve años. Haeros sobrevivió enviando a uno de sus clones a estrechar la mano de su mejor amigo mientras él detonaba el recinto desde afuera. Con el estallido inmediato del conflicto, los Ravek bloquearon las rutas exteriores y dejaron a Daimón incomunicado lejos de la capital, atrapado en plena misión diplomática. Sin el heredero legítimo presente y con los mayores caídos, la Suprema Corte me obligó a pasar por una Selección de emergencia y a asumir el trono con apenas quince años.',
-        'Jamás estuve hecho para la brutalidad del combate cuerpo a cuerpo. Durante los seis años que duró la guerra contra los Ravek, mi lugar estuvo entre mapas, estrategias de defensa y las sombras que me concedió mi dragón, un don silencioso que utilicé para anticipar ataques y mantener a la población a salvo. A diferencia de nosotros, los Ravek estaban vinculados a grifos, pero fueron los únicos dispuestos a recurrir a la magia oscura para corromper ese lazo a cambio de un poder desmedido.',
-        'Hace tres años logramos derrotarlos y declarar por fin la paz. Haeros fue juzgado y sentenciado a muerte por traición, su Casa fue disuelta y la magia oscura quedó prohibida. A los jóvenes, niños y civiles inocentes de su linaje se les perdonó la vida, aunque sus vínculos fueron revocados y quedaron bajo el resguardo de mi familia para cerrar las heridas del reino.',
-        'Cumplí con cada deber hasta concluir la reconstrucción, pero aquellos años dejaron marcas silenciosas: la hiperacusia que vuelve hirientes los ruidos fuertes y las lagunas de memoria que me acompañan hasta hoy. En cuanto las fronteras volvieron a abrirse y Daimón regresó para ocupar finalmente el trono que siempre le había correspondido junto al Consejo, di un paso al costado sin dudarlo. Los mayores nunca aprobaron que me marchara y todavía velan por mí a la distancia, aunque mis hermanos siguen siendo mi hogar y mi mayor alegría.',
+        'Aún hoy, cuando el sueño se vuelve ingrato, las brasas de aquella tarde regresan para arrancarle el nombre de su padre en mitad de la noche; Evrian había sido el único sostén de los tres hermanos desde que su madre falleciera años atrás a causa de una extraña enfermedad. La verdad de la traición no tardó en revelarse: Haeros había sobrevivido enviando a uno de sus clones a estrechar la mano de su viejo amigo mientras él detonaba el recinto desde el exterior. Al instante, las fuerzas Ravek bloquearon las rutas exteriores y dejaron a Korai incomunicada lejos de la capital, atrapada en el otro extremo de su misión diplomática. Sin la heredera presente y con los mayores caídos, la Suprema Corte no dejó margen a la espera: obligó a Lucian a atravesar una Selección de emergencia y a asumir el trono siendo apenas un adolescente.',
+        'Lucian jamás estuvo hecho para la ferocidad del cuerpo a cuerpo. Durante los largos años que se prolongó el conflicto contra los Ravek, su campo de batalla fueron los mapas, la estrategia defensiva y el don silencioso de las sombras que le confirió su dragón, Derys, una habilidad que empleó para anticipar emboscadas y resguardar a los civiles. A diferencia de los Vaelor, la Casa Ravek compartía vínculo con grifos, pero fue la única dispuesta a mancillar ese lazo con magia oscura a cambio de una fuerza antinatural.',
+        'Cuando la victoria finalmente inclinó la balanza y la paz pudo proclamarse, la justicia no titubeó: Haeros fue condenado por traición, la Casa Ravek fue disuelta y la magia oscura quedó proscrita bajo leyes severas. Sin embargo, Lucian se negó a perpetuar el odio sobre inocentes; a los jóvenes, niños y civiles de aquel linaje se les perdonó la vida y, tras revocar sus vínculos corrompidos, quedaron bajo el resguardo de la Casa Vaelor para que la herida del reino pudiera cicatrizar.',
+        'Sostuvo cada obligación hasta culminar la reconstrucción, pero la corona cobró su precio en silencio. El estruendo de las explosiones dejó tras de sí una hiperacusia implacable, y el agotamiento del trauma fracturó su memoria en lagunas impredecibles que él prefirió disfrazar de simple distracción antes que desenterrar viejos horrores. En cuanto las fronteras volvieron a abrirse y Korai regresó para ocupar al fin el lugar que siempre le había correspondido junto al Consejo, Lucian dio un paso al costado sin mirar atrás. Aunque los ancianos de la Casa jamás comprendieron su partida y continúan velando por él desde las sombras, el amor intacto de sus hermanos fue la certeza que le permitió marcharse en paz.',
       ],
     },
     {
       numeral: 'III',
       title: 'La claridad elegida',
       paragraphs: [
-        'Hoy vivo en una ciudad lejana, ajena por completo a la magia y a mi antiguo apellido. Estudio la Licenciatura en Sistemas Informáticos como un alumno cualquiera, paso mis tardes libres leyendo ciencia ficción en mi plaza favorita o perdiéndome en videojuegos frente a la computadora que armé con tanto esfuerzo, y trabajo medio tiempo en una cafetería acogedora cerca de casa solo porque adoro el aroma del café recién hecho por las mañanas, aunque irónicamente no disfrute beberlo.',
-        'Con la ayuda de los sabios logramos transmutar a mi dragón, Derys, en un pequeño perro salchicha llamado Kino. Al principio detestaba la idea con toda su dignidad herida, hasta que descubrió el placer de vivir recostado panza arriba, comiendo croquetas y recibiendo caricias. Además le adopté una compañera, Kanela, una perrita salchicha genuina que no sospecha con qué criatura convive y se dedica a fastidiarlo todo el día.',
-        'Cualquiera que escuche mi historia esperaría encontrar a alguien frío o apagado, pero elegí exactamente lo opuesto. Ya pasé demasiados años obligado a guardar la compostura y el silencio; hoy me niego a desperdiciar la paz que tanto me costó conseguir. Conservo mis modales amables y un trato suave, sí, aunque mi verdadera naturaleza es mucho más vivaz: soy cariñoso, risueño y tan conversador que, si alguien me da cuerda con un tema que me entusiasma, puedo hablar sin parar como un loro. Por fin tengo una vida común y luminosa, y no la cambiaría por nada.',
+        'Lejos de las torres de Eridia, en una ciudad ajena por completo a la magia y al peso de su apellido, Lucian aprendió al fin el oficio sencillo de pertenecer solo a sí mismo. Cursa la Licenciatura en Sistemas Informáticos mezclado entre estudiantes comunes, dedica sus horas libres a los videojuegos en la computadora que armó pieza a pieza y pasa las tardes apacibles leyendo ciencia ficción en su plaza favorita. Sin necesidad económica alguna, eligió un empleo de medio tiempo en una pequeña cafetería únicamente porque el aroma del café recién preparado por las mañanas le devuelve una calidez doméstica incomparable, pese a no soportar su sabor amargo.',
+        'No viajó completamente solo. Con el auxilio de los sabios antiguos logró transmutar a su dragón, Derys, en un diminuto perro salchicha bautizado como Kino. Al comienzo, la criatura milenaria sobrellevó el hechizo con toda la dignidad herida, hasta que descubrió las bondades indiscutibles de las siestas al sol, las croquetas y las caricias en la panza. Para colmo de su solemnidad perdida, Lucian adoptó además a Kanela, una perrita salchicha absolutamente terrenal que ignora por completo con qué leyenda comparte la cama y dedica sus días a perseguirlo por todo el departamento.',
+        'Quien conociera solo el eco de su pasado esperaría hallar a un hombre frío o distante, pero Lucian eligió deliberadamente la luz contraria. Tras pasar años obligado a la compostura y al silencio, se niega a desperdiciar la calma que tanto le costó conquistar. Aunque todavía conserva la elegancia serena heredada de otra vida —y guarda bajo llave cualquier mención a su origen real salvo para quienes habitan lo más hondo de su afecto—, en confianza se revela tal cual es: cariñoso, luminoso, risueño y capaz de hablar sin pausa sobre aquello que le apasiona. Al fin tiene una vida ordinaria y tibia, y no la trocaría por ningún reino.',
       ],
     },
   ],
-  bonds: [
+
+  partner: {
+    name: 'Zafir',
+    role: 'Mi compañero · Dueño de florerías',
+    since: 'Oficiales desde el 20 de diciembre',
+    tagline: 'Entre el aroma del café de la mañana y flores sin motivo.',
+    summary:
+      'Alto, de cabello negro y porte elegante, Zafir construyó con años de esfuerzo y dedicación varias cadenas de florerías. Acostumbrado a moverse entre flores, clientes y reuniones, encontró en las mañanas tranquilas de cierta cafetería el refugio que no sabía que necesitaba.',
+    letterTitle: 'Del café de la mañana a las flores',
+    letterParagraphs: [
+      'Todo comenzó con una amistad que ninguno de los dos imaginó que terminaría convirtiéndose en algo mucho más grande. Lucian, el menor de los dos, había dejado atrás los salones del palacio, los protocolos y una corona que nunca quiso llevar para cambiar todo aquello por una pequeña cafetería, donde pasaba sus días preparando cafés, atendiendo clientes y disfrutando por primera vez de una vida verdaderamente suya.',
+      'Zafir, por otro lado, era un hombre alto, de cabello negro y porte elegante, dueño de varias cadenas de florerías que había levantado con años de esfuerzo y dedicación. Aunque estaba acostumbrado a vivir rodeado de flores, compromisos y reuniones, encontraba una quietud especial en los pequeños momentos de su rutina.',
+      'Fue precisamente en aquella cafetería donde sus caminos empezaron a cruzarse. Al principio fueron simples saludos; después, conversaciones que se alargaban más de lo necesario y, finalmente, visitas que parecían tener como única excusa volver a verse. El florista comenzó a aparecer cada mañana por su café habitual, mientras que el joven de cabellos rubios encontraba cualquier pretexto para pasar por alguna de sus florerías.',
+      'Se hicieron amigos sin notar el instante exacto en que sucedió. Compartían tardes tranquilas, bromas, confidencias y gestos diminutos que decían más que cualquier discurso: Zafir solía llevarle flores sin motivo alguno, y Lucian le preparaba el café exactamente como le gustaba. Con el paso del tiempo las miradas se volvieron más largas y los silencios dejaron de pesar; aquel florista capaz de hacer florecer hasta las plantas más delicadas descubrió que había encontrado en Lucian su propio jardín, hasta que el 20 de diciembre decidieron llamarlo por su nombre.',
+    ],
+  },
+
+  siblings: [
     {
-      name: 'Kino & Kanela',
-      role: 'Dragón retirado & Caos doméstico',
-      note: 'Kino (Derys) es una bestia milenaria de sombras reducida por hechizo a un perro salchicha; fingió indignación los primeros días, pero hoy solo exige siestas al sol, croquetas y caricias en la panza. A su lado está Kanela, cien por ciento terrenal e inconsciente de que duerme junto a una leyenda antigua, cuya misión vital es perseguirlo y quitarle toda solemnidad al departamento.',
-      image: './images/kino-kanela.jpg',
-      featured: true,
-    },
-    {
-      name: 'Daimón Vaeriōn',
-      role: 'Hermano mayor · Casa Real Vaelor',
-      note: 'El heredero legítimo que se encontraba en una misión de paz cuando estalló la tragedia. Al finalizar la guerra retomó su lugar en el trono junto al Consejo, devolviéndole a Lucian la libertad que tanto anhelaba.',
+      name: 'Korai Vaeriōn',
+      role: 'Hermana mayor · Casa Real Vaelor',
+      note: 'Heredera legítima de la corona. Al encontrarse lejos en una misión diplomática de paz cuando estalló la traición, quedó aislada tras el cierre de fronteras; al regresar con el fin de la guerra retomó su lugar junto al Consejo y le devolvió a Lucian la libertad que siempre soñó.',
     },
     {
       name: 'Sayer Vaeriōn',
       role: 'Hermano menor · Casa Real Vaelor',
-      note: 'El más pequeño de los tres, a quien Lucian protegió entre las cenizas del jardín siendo apenas un niño. Su bienestar es la razón por la que nunca se arrepintió de haber sostenido el reino.',
+      note: 'El más pequeño de los tres, a quien Lucian protegió entre las cenizas y el fuego de los jardines. Su risa y su bienestar siguen siendo el motivo por el cual Lucian jamás se arrepintió de haber resistido.',
     },
   ],
-  quotes: [
+
+  pets: {
+    name: 'Kino & Kanela',
+    role: 'Dragón retirado · Caos doméstico',
+    note: 'Kino (Derys) es una bestia milenaria de sombras reducida por hechizo a un perro salchicha; fingió indignación los primeros días, pero hoy solo exige siestas al sol, croquetas y caricias en la panza. A su lado vive Kanela, cien por ciento terrenal e inocente de la leyenda con la que duerme, dedicada a tiempo completo a perseguirlo y desarmar toda su solemnidad.',
+  },
+
+  gallery: [
     {
-      text: 'All human wisdom is contained in these two words: Wait and Hope.',
-      source: 'The Count of Monte Cristo',
+      id: 'g1',
+      src: './images/galeria-1.jpg',
+      caption: 'Mañanas suaves',
+      category: 'lucian',
+      span: 'tall',
     },
     {
-      text: 'Nothing is sweeter than one’s own home, even if one dwells in a rich house in a strange land.',
-      source: 'The Odyssey',
+      id: 'g2',
+      src: './images/galeria-2.jpg',
+      caption: 'Nosotros · 20.12',
+      category: 'pareja',
+      span: 'square',
     },
     {
-      text: 'Cualquier tecnología suficientemente avanzada es indistinguible de la magia.',
-      source: 'Arthur C. Clarke',
+      id: 'g3',
+      src: './images/galeria-3.jpg',
+      caption: 'Flores sin motivo',
+      category: 'pareja',
+      span: 'square',
+    },
+    {
+      id: 'g4',
+      src: './images/galeria-4.jpg',
+      caption: 'Luz de tarde',
+      category: 'lucian',
+      span: 'wide',
+    },
+    {
+      id: 'g5',
+      src: './images/galeria-5.jpg',
+      caption: 'Refugio en calma',
+      category: 'lucian',
+      span: 'square',
+    },
+    {
+      id: 'g6',
+      src: './images/galeria-6.jpg',
+      caption: 'Café & pétalos',
+      category: 'pareja',
+      span: 'square',
     },
   ],
 };
